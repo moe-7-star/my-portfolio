@@ -1,0 +1,372 @@
+<html>
+         <head>
+                 <title>  Personal info Page</title> 
+         
+         <head>
+         <body>
+                 <table border="1" cellspacing="0" width="800"align="center" height="300">  
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="4">MY PROFILE</td>
+                                
+                           <tr bgcolor="#7fbde6">
+                                   <td colspan="2"><img src="picture.jpg" height="300"/></td>
+                                   <td width="250" >
+<p>
+                                                   <b>Moise Mamba kande<b>
+                                                   student in computer science<br>
+                                                   contact:+260970194360
+                                                   Email:mambakande7@gmail.com<br>
+                                                   St ID:2024015016</td>
+                                                   <p>
+                                   
+                           </tr>
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="4"><font size="4">  Personal info Page</font</td>
+                                  
+                                   
+                           </tr>
+                           <tr>
+                                   <td width="200" bgcolor="#7fbde6">
+&nbsp;&nbsp;<a href="#">Home</a><br/><br/>
+&nbsp;&nbsp;<a href="#">Qualification</a><br/><br/>
+&nbsp;&nbsp;<a href="#">Personal info</a><br/><br/>
+&nbsp;&nbsp;<a href="#">languages spoken</a><br/><br/>
+&nbsp;&nbsp;<a href="#">Hobbies</a><br/><br/>
+&nbsp;&nbsp;<a href="#">Contact me</a><br/><br/> </td>
+                                   <td colspan="2">  
+                  <li>Full Name:Moise mamba kande</li>
+                   <li>Date of birth:July 31,2003</li>
+                   <li>Nationality:Congolese</li>
+                   <li>Gender:Masculine</li>
+                   <li>Religion:Christian</li>
+
+</td>
+                                    
+                                   
+                           </tr>
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="3">&copy;Copy right</td>
+                                
+                           </tr>
+
+
+                 </table>
+
+         </body>
+                    
+
+</html
+<html>
+         <head>
+                 <title> Qualification Page</title> 
+         
+         <head>
+         <body>
+                 <table border="1" cellspacing="0" width="800"align="center" height="300">  
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="4">MY PROFILE</td>
+                                
+                           <tr bgcolor="#7fbde6">
+                                   <td colspan="2"><img src="picture.jpg" height="300"/></td>
+                                   <td width="250" >
+<p>
+                                                   <b>Moise Mamba kande<b>
+                                                   Student in computer science<br>
+                                                   contact:+260970194360
+                                                   Email:mambakande7@gmail.com<br>
+                                                   St ID:2024015016</td>
+                                                   <p>
+                                   
+                           </tr>
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="4"><font size="4"> Qualification Page</font</td>
+                                  
+                                   
+                           </tr>
+                           <tr>
+                                   <td width="200" bgcolor="#7fbde6">
+&nbsp;&nbsp;<a href="#">Home</a><br/><br/>
+&nbsp;&nbsp;<a href="#">Qualification</a><br/><br/>
+&nbsp;&nbsp;<a href="#">Personal info</a><br/><br/>
+&nbsp;&nbsp;<a href="#">languages spoken</a><br/><br/>
+&nbsp;&nbsp;<a href="#">Hobbies</a><br/><br/>
+&nbsp;&nbsp;<a href="#">Contact me</a><br/><br/> </td>
+                                   <td colspan="2"> 
+Academic Qualifications:<br>
+<li>  ⁠Bachelor’s Degree in Computer Science – University of Zambia  
+<li>  ⁠Diploma in Business Administration – Evelyn Hone College  
+<li>  ⁠Grade 12 Certificate – [College Imara]  
+
+Professional Qualifications:
+<li>  ⁠Cisco Certified Network Associate (CCNA) </li> 
+<li>  ⁠Microsoft Office Specialist (MOS)  </li>
+<li>  ⁠Project Management Professional (PMP) </li> 
+<li>  ⁠Certified Digital Marketing Professional – Google</li>
+
+Other Useful Qualifications:
+<li> ⁠First Aid Certification – Red Cross</li>  
+ <li>⁠Driving License – Class B  </li>
+<li>⁠Language Proficiency Certificate (e.g. DELF B2 in French)  </li>
+<li>⁠Public Speaking or Leadership Training – Toastmasters</li>
+
+</td>
+                                    
+                                   
+                           </tr>
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="3">&copy;Copy right</td>
+                                
+                           </tr>
+
+
+                 </table>
+
+         </body>
+                    
+
+</html
+<html>
+         <head>
+                 <title>Contact Page</title> 
+         
+         <head>
+         <body>
+                 <table border="1" cellspacing="0" width="800"align="center" height="300">  
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="4">MY PROFILE</td>
+                                
+                           <tr bgcolor="#7fbde6">
+                                   <td colspan="2"><img src="picture.jpg" height="300"/></td>
+                                   <td width="250" >
+<p>
+                                                   <b>Moise Mamba kande<br>
+                                                   Student in computer science<br>
+                                                   contact:+260970194360
+                                                   Email:mambakande7@gmail.com<br>
+                                                   St ID:2024015016</td>
+                                                   <p>
+                                   
+                           </tr>
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="4"><font size="4">Contact Page</font</td>
+                                  
+                                   
+                           </tr>
+                           <tr>
+                                   <td width="200" bgcolor="#7fbde6">
+&nbsp;&nbsp;<a href="default.html">Home</a><br/><br/>
+&nbsp;&nbsp;<a href="qualification.html">Qualification</a><br/><br/>
+&nbsp;&nbsp;<a href="Personal info.html">Personal info</a><br/><br/>
+&nbsp;&nbsp;<a href="Languages spoken.html">languages spoken</a><br/><br/>
+&nbsp;&nbsp;<a href="Hobbies.html">Hobbies</a><br/><br/>
+ </td>
+                                   <td colspan="2">
+                                  <li>Mobile:+260760194360<li/>
+                                  <li>Whatsapp:https://web.whatsapp.com/</li>
+
+                                  <li>Instagram:Moses knd</li>
+                                  <li>Email:mambakande7@gmail.com
+</td>
+                                    
+                                   
+                           </tr>
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="3">&copy;Copy right</td>
+                                
+                           </tr>
+
+
+                 </table>
+
+         </body>
+                    
+
+</html
+<html>
+         <head>
+                 <title>Hobbies Page</title> 
+         
+         <head>
+         <body>
+                 <table border="1" cellspacing="0" width="800"align="center" height="300">  
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="4">MY PROFILE</td>
+                                
+                           <tr bgcolor="#7fbde6">
+                                   <td colspan="2"><img src="picture.jpg" height="300"/></td>
+                                   <td width="250" >
+<p>
+                                                   <b>Moise Mamba kande<b>
+                                                   student in computer science<br>
+                                                   contact:+260970194360
+                                                   Email:mambakande7@gmail.com<br>
+                                                   St ID:2024015016</td>
+                                                   <p>
+                                   
+                           </tr>
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="4"><font size="4">Hobbies Page</font</td>
+                                  
+                                   
+                           </tr>
+                           <tr>
+                                   <td width="200" bgcolor="#7fbde6">
+&nbsp;&nbsp;<a href="default.html">Home</a><br/><br/>
+&nbsp;&nbsp;<a href="qualification.html">Qualification</a><br/><br/>
+&nbsp;&nbsp;<a href="Personal info.html">Personal info</a><br/><br/>
+&nbsp;&nbsp;<a href="Languages spoken.html">languages spoken</a><br/><br/>
+&nbsp;&nbsp;<a href="Hobbies.html">Hobbies</a><br/><br/>
+&nbsp;&nbsp;<a href="Contact me.html">Contact me</a><br/><br/> </td>
+                                   <td colspan="2">
+                                          <ul>
+                                           <li>Baketball</li>
+                                           <li>Trading</li>
+                                           <li>Movies</li>
+                                           <li>Animes</li>          
+                                           <li>Music</li>
+                                           <li>Traveling</li>
+                                          </td>
+                                    
+                                   
+                           </tr>
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="3">&copy;Copy right</td>
+                                
+                           </tr>
+
+
+                 </table>
+
+         </body>
+                    
+
+</html
+<html>
+         <head>
+                 <title>Home Page</title> 
+         
+         <head>
+         <body>
+                 <table border="1" cellspacing="0" width="800"align="center" height="300">  
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="4">MY PROFILE</td>
+                                
+                           <tr bgcolor="#7fbde6">
+                                   <td colspan="2"><img src="picture.jpg" height="300"/></td>
+                                   <td width="250" >
+<p>
+                                                   <b>Moise Mamba kande<br>
+                                                   Student in computer science<br>
+                                                   contact:+260970194360
+                                                   Email:mambakande7@gmail.com<br>
+                                                   St ID:2024015016</td>
+                                                   <p>
+                                   
+                           </tr>
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="4"><font size="4">Home Page</font</td>
+                                  
+                                   
+                           </tr>
+                           <tr>
+                                   <td width="200" bgcolor="#7fbde6">
+&nbsp;&nbsp;<a href="default.html">Home</a><br/><br/>
+&nbsp;&nbsp;<a href="qualification.html">Qualification</a><br/><br/>
+&nbsp;&nbsp;<a href="Personal info.html">Personal info</a><br/><br/>
+&nbsp;&nbsp;<a href="Languages spoken.html">languages spoken</a><br/><br/>
+&nbsp;&nbsp;<a href="Hobbies.html">Hobbies</a><br/><br/>
+&nbsp;&nbsp;<a href="Contact.html">Contact</a><br/><br/>
+ </td>
+                                   <td colspan="2">
+<p>
+Hello Dears,welcome to my profile !!!
+<p><br>
+ <p>My name is Moise mamba kande.currently I am a computer science student,second year at Zcas Universiry.I am passionate about learning intelligence behind every model of computer<p>
+<p>my expected learning for this program are 4 years
+<p>
+<p>
+I'm towards handling lectures on various computer science domains.
+<ul>
+<li>Web design and developement</li>
+<li>Game design and developement</li>
+</ul>
+<p>
+<p>
+I always seek for opportunities to explore my capabilities.
+<p>
+<p>Thanking you, for your visit !<p>
+                                         </td>
+                                    
+                                   
+                           </tr>
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="3">&copy;Copy right</td>
+                                
+                           </tr>
+
+
+                 </table>
+
+         </body>
+                    
+
+</html
+<html>
+         <head>
+                 <title>  languages spoken Page</title> 
+         
+         <head>
+         <body>
+                 <table border="1" cellspacing="0" width="800"align="center" height="300">  
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="4">MY PROFILE</td>
+                                
+                           <tr bgcolor="#7fbde6">
+                                   <td colspan="2"><img src="picture.jpg" height="300"/></td>
+                                   <td width="250" >
+<p>
+                                                   <b>Moise Mamba kande<b>
+                                                   student in computer science<br>
+                                                   contact:+260970194360
+                                                   Email:mambakande7@gmail.com<br>
+                                                   St ID:2024015016</td>
+                                                   <p>
+                                   
+                           </tr>
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="4"><font size="4">  languages spoken Page</font</td>
+                                  
+                                   
+                           </tr>
+                           <tr>
+                                   <td width="200" bgcolor="#7fbde6">
+&nbsp;&nbsp;<a href="#">Home</a><br/><br/>
+&nbsp;&nbsp;<a href="#">Qualification</a><br/><br/>
+&nbsp;&nbsp;<a href="#">Personal info</a><br/><br/>
+&nbsp;&nbsp;<a href="#">languages spoken</a><br/><br/>
+&nbsp;&nbsp;<a href="#">Hobbies</a><br/><br/>
+&nbsp;&nbsp;<a href="#">Contact me</a><br/><br/> </td>
+                                   <td colspan="2">  
+                                  <li>English</li>
+                                  <li>French</li>
+                                  <li>Swahili</li>
+                                  <li>Lingala</li>
+                              
+
+
+</td>
+                                    
+                                   
+                           </tr>
+                           <tr align="center"bgcolor="#f8ab3c">
+                                   <td colspan="3">&copy;Copy right</td>
+                                
+                           </tr>
+
+
+                 </table>
+
+         </body>
+                    
+
+</html
